@@ -1,6 +1,6 @@
 export default function TestPage() {
   return (
-    <div className="p-10">
+    <div className="p-10 bg-background text-foreground min-h-screen">
       <h1 className="text-2xl font-bold mb-4">Test DaisyUI</h1>
 
       {/* Test boutons DaisyUI */}
